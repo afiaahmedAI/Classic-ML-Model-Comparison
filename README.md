@@ -61,3 +61,9 @@ Precision dropped for every model after weighting, so the gain in recall came wi
 - The diabetes data has zeros in columns such as insulin and skin thickness that likely mean missing values. The notebook does not impute them.
 - California housing prices are capped at 5.0 ($500,000), which limits how well any model can fit the top of the range.
 - These are learning notebooks on small public datasets, not clinical or valuation tools.
+
+## Possible next steps
+
+- Add 5-fold cross-validation so model gaps come with a spread.
+- Impute the zero values in the diabetes columns and compare scores.
+- Try a few decision thresholds on the diabetes task.
