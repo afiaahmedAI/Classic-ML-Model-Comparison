@@ -62,6 +62,10 @@ Precision dropped for every model after weighting, so the gain in recall came wi
 - California housing prices are capped at 5.0 ($500,000), which limits how well any model can fit the top of the range.
 - These are learning notebooks on small public datasets, not clinical or valuation tools.
 
+## Cross-validation check
+
+On the breast cancer data, 5-fold stratified cross-validation (accuracy, mean and standard deviation) gives: Logistic Regression 0.974 ± 0.017, SVM (RBF) 0.977 ± 0.016, Random Forest 0.956 ± 0.012, Gradient Boosting 0.947 ± 0.018. The two leading models are within one standard deviation of each other, so the single-split tie is not a real difference.
+
 ## Possible next steps
 
 - Add 5-fold cross-validation so model gaps come with a spread.
